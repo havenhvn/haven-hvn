@@ -1,0 +1,24 @@
+[package]
+name = "hvn-wallet"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+hvn-core = { path = "../hvn-core" }
+
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+dirs = "5.0"
+bip39 = "2.2"
+rand = "0.8"
+
+# Enable JSON support for ureq so .into_json() works
+ureq = { version = "2.12", features = ["json", "tls"] }
+
+# Nice error handling
+anyhow = "1.0"
+
+# To hash mnemonic -> 32-byte address seed
+sha2 = "0.10"

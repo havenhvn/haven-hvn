@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "hvn-core",
+    "hvn-node",
+    "hvn-wallet",
+]
+resolver = "2"

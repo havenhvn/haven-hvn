@@ -1,0 +1,31 @@
+# Rust / Cargo
+target/
+Cargo.lock
+
+# Local chain data
+data/
+data-peer/
+data-dev/
+*.log
+
+# Dist / release bundles
+dist/
+*.tar.gz
+*.zip
+
+# RandomX build
+randomx/build/
+randomx/.vs/
+randomx/*.exe
+
+# IDE / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Actual local data dirs on this box
+data-mainnet/
+dev-data/
+peer-data/
